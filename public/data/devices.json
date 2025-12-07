@@ -1,0 +1,127 @@
+[
+    {
+        "id": 1,
+        "name": "Akıllı Termostat",
+        "status": "online"
+    },
+    {
+        "id": 2,
+        "name": "Güvenlik Kamerası",
+        "status": "online"
+    },
+    {
+        "id": 3,
+        "name": "Akıllı Kilit",
+        "status": "offline"
+    },
+    {
+        "id": 4,
+        "name": "LED Ampul",
+        "status": "online"
+    },
+    {
+        "id": 5,
+        "name": "Hareket Sensörü",
+        "status": "online"
+    },
+    {
+        "id": 6,
+        "name": "Akıllı Priz",
+        "status": "offline"
+    },
+    {
+        "id": 7,
+        "name": "Robot Süpürge",
+        "status": "online"
+    },
+    {
+        "id": 8,
+        "name": "Akıllı TV",
+        "status": "online"
+    },
+    {
+        "id": 9,
+        "name": "Kapı Zili",
+        "status": "offline"
+    },
+    {
+        "id": 10,
+        "name": "Klima Kontrolü",
+        "status": "online"
+    },
+    {
+        "id": 11,
+        "name": "Duman Dedektörü",
+        "status": "online"
+    },
+    {
+        "id": 12,
+        "name": "Su Sensörü",
+        "status": "offline"
+    },
+    {
+        "id": 13,
+        "name": "Garaj Kapısı",
+        "status": "online"
+    },
+    {
+        "id": 14,
+        "name": "Perde Motoru",
+        "status": "online"
+    },
+    {
+        "id": 15,
+        "name": "Akıllı Hoparlör",
+        "status": "offline"
+    },
+    {
+        "id": 16,
+        "name": "Hava Kalitesi Ölçer",
+        "status": "online"
+    },
+    {
+        "id": 17,
+        "name": "Akıllı Saat",
+        "status": "online"
+    },
+    {
+        "id": 18,
+        "name": "Fitness Bilekliği",
+        "status": "offline"
+    },
+    {
+        "id": 19,
+        "name": "Bebek Monitörü",
+        "status": "online"
+    },
+    {
+        "id": 20,
+        "name": "Akıllı Buzdolabı",
+        "status": "online"
+    },
+    {
+        "id": 21,
+        "name": "Çamaşır Makinesi",
+        "status": "offline"
+    },
+    {
+        "id": 22,
+        "name": "Bulaşık Makinesi",
+        "status": "online"
+    },
+    {
+        "id": 23,
+        "name": "Akıllı Fırın",
+        "status": "online"
+    },
+    {
+        "id": 24,
+        "name": "Kahve Makinesi",
+        "status": "offline"
+    },
+    {
+        "id": 25,
+        "name": "Su Isıtıcı",
+        "status": "online"
+    }
+]
